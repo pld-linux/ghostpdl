@@ -13,13 +13,13 @@
 Summary:	PostScript, PDF and XPS interpreter and renderer
 Summary(pl.UTF-8):	Interpreter i renderer PostScriptu, PDF oraz XPS
 Name:		ghostpdl
-Version:	10.08.0
+Version:	10.08.1
 Release:	1
 License:	AGPL v3+
 Group:		Applications/Graphics
 #Source0Download: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases
-Source0:	https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/%{name}-%{version}.tar.xz
-# Source0-md5:	98960f12dbf9252c8ff8ec1741deb07f
+Source0:	https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/%{name}-%{version}.tar.xz
+# Source0-md5:	6a29d424fa8c3d6c9a17668710bb0cd9
 Patch0:		%{name}-fonts_locations.patch
 Patch1:		%{name}-make.patch
 Patch2:		%{name}-system-libs.patch
